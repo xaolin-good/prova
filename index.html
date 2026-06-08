@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrutaFresh - O Seu Hortifrúti Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="ph ph-shopping-bag"></i> FrutaFresh
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#cursos" class="nav-link">Produtos</a></li>
+                    <li><a href="#numeros" class="nav-link">Sobre Nós</a></li>
+                    <li><a href="#noticias" class="nav-link">Novidades</a></li>
+                    <li><a href="#eventos" class="nav-link">Ofertas</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Trocar Tema">
+                    <i class="ph ph-moon"></i>
+                </button>
+                <a href="#contato" class="btn btn-primary d-none-mobile">Comprar Agora</a>
+                <button class="icon-btn menu-btn" id="menu-btn" aria-label="Abrir Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+
+        </div>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <div id="carousel" class="carousel">
+                <div class="carousel-slide active">
+                    <img src="img/slide01.jpg" alt="Frutas Frescas Colinhas na Hora" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <h1>As frutas mais frescas direto para sua mesa</h1>
+                        <p>Selecionamos rigorosamente os melhores produtores para garantir 
+                            sabor, saúde e alta qualidade nas suas refeições diárias.
+                        </p>
+                        <a href="#cursos" class="btn btn-primary">
+                            Ver Nossos Combos</a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="img/slide02.jpg" alt="Variedade de Frutas no Estoque" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <h1>Entrega rápida e pedidos personalizados</h1>
+                        <p>Monte sua cesta semanal ou faça o pedido para seu comércio. 
+                            Atendemos atacado e varejo com logística própria refrigerada.
+                        </p>
+                        <a href="#contato" class="btn btn-primary">
+                            Fazer um Pedido</a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="img/slide03.jpg" alt="naturais e baratas" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <h1>Qualidade e pronto atendimento</h1>
+                        <p>a qualque momento e hora compre conosco a preço de "BANANA".
+                        </p>
+                        <a href="#contato" class="btn btn-primary">
+                            Fazer um Pedido</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control prev" id="btn-prev">
+                <i class="ph ph-caret-left"></i>
+            </button>
+            <button class="carousel-control next" id="btn-next">
+                <i class="ph ph-caret-right"></i>
+            </button>
+        </section>
+        <section id="cursos" class="section bg-alt">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Nossas Categorias</h2>
+                    <div class="line"></div>
+                    <p>Opções completas criadas para atender desde o consumo familiar 
+                       até o abastecimento de grandes cozinhas e restaurantes.
+                    </p>
+                </div>
+                <div class="grid grid-cards">
+                    <article class="card">
+                        <div class="card-icon-wrapper">
+                            <i class="ph ph-basket"></i>
+                        </div>
+                        <h3>Cestas Selecionadas</h3>
+                        <p>Assinaturas semanais ou compras avulsas de frutas da estação, 
+                            higienizadas e prontas para o consumo da sua família.
+                        </p>
+                        <a href="#" class="btn btn-outline">Ver Preços</a>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon-wrapper">
+                            <i class="ph ph-truck"></i>
+                        </div>
+                        <h3>Vendas no Atacado</h3>
+                        <p>Fornecimento programado com preços competitivos para hotéis, 
+                            restaurantes, lanchonetes e feiras da região.
+                        </p>
+                        <a href="#" class="btn btn-outline">Solicitar Orçamento</a>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon-wrapper">
+                            <i class="ph ph-leaf"></i>
+                        </div>
+                        <h3>Linha de Orgânicos</h3>
+                        <p>Frutas certificadas livres de agrotóxicos ou fertilizantes químicos, 
+                            cultivadas respeitando integralmente o meio ambiente.
+                        </p>
+                        <a href="#" class="btn btn-outline">Conhecer Linha</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="numeros" class="section stats-section">
+            <div class="container">
+                <div class="section-title title-light">
+                    <h2>Nossa Presença no Mercado</h2>
+                    <div class="line"></div>
+                </div>
+                <div class="grid grid-stats">
+                    <div class="stat-box">
+                        <i class="ph ph-users"></i>
+                        <span class="stat-num" data-target="2500">0</span>
+                        <p>Clientes Satisfeitos</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="ph ph-orange"></i>
+                        <span class="stat-num" data-target="35">0</span>
+                        <p>Variedades em Estoque</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="ph ph-package"></i>
+                        <span class="stat-num" data-target="6">0</span>
+                        <p>Cestas Disponíveis</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="ph ph-moped"></i>
+                        <span class="stat-num" data-target="400">0</span>
+                        <p>Entregas Diárias</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section id="noticias-eventos" class="section">
+            <div class="container grid dual-layout">
+                <div class="news-container" id="noticias">
+                    <h3 class="box-title">Dicas e Novidades</h3>
+                    <article class="news-item">
+                        <img src="img/news01.jpg" alt="Frutas Cítricas" class="news-img">
+                        <div class="news-text">
+                            <h4>Chegada do lote de frutas cítricas da estação</h4>
+                            <span class="news-date">11 de junho, 2026</span>
+                            <p>Recebemos laranjas, limões e tangerinas fresquíssimas com 
+                                descontos especiais para compras em caixas fechadas.</p>
+                        </div>
+                    </article>
+                    <article class="news-item">
+                        <img src="img/news02.jpg" alt="Morangos Hidropônicos" class="news-img">
+                        <div class="news-text">
+                            <h4>Morangos hidropônicos já disponíveis</h4>
+                            <span class="news-date">10 de junho, 2026</span>
+                            <p>Adicione em sua cesta os novos morangos selecionados, doces 
+                                e cultivados com tecnologia de ponta protetiva.</p>
+                        </div>
+                        
+                    </article>
+                </div>
+                <div class="events-container" id="eventos">
+                    <h3 class="box-title">Próximos Dias de Desconto</h3>
+
+                    <div class="event-item">
+                        <div class="event-calendar">
+                            <span class="day">10</span>
+                            <span class="month">JUN</span>
+                        </div>
+                        <div class="event-text">
+                            <h4>Terça-Feira Verde: 20% OFF em Orgânicos</h4>
+                            <span class="event-meta">
+                                <i class="ph ph-map-pin"></i> Loja Física & Delivery |
+                                <i class="ph ph-clock"></i> 08:00 - 19:00
+                            </span>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="event-calendar">
+                            <span class="day">18</span>
+                            <span class="month">JUN</span>
+                        </div>
+                        <div class="event-text">
+                            <h4>Shed Comercial: Saldão do Atacado</h4>
+                            <span class="event-meta">
+                                <i class="ph ph-map-pin"></i> Galpão Central de Cargas |
+                                <i class="ph ph-clock"></i> 05:00 - 12:00
+                            </span>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+        </section>
+        <section class="section bg-alt" id="contato">
+            <div class="container grid contact-layout">
+                <div class="contact-info">
+                    <h2>Fique em dia com sua saúde</h2>
+                    <p>Fale conosco para tirar dúvidas sobre regiões de entrega, agendar 
+                        pedidos recorrentes ou solicitar tabelas de atacado.
+                    </p>
+                    <ul class="contact-list">
+                        <li><i class="ph ph-envelope-simple"></i>
+                        pedidos@frutafresh.com.br
+                        </li>
+                        <li><i class="ph ph-phone"></i>
+                        (47) 99999-0000
+                        </li>
+                        <li><i class="ph ph-buildings"></i>
+                        Av. dos Expedicionários, 2150 - Campo da Água 
+                        Verde - Canoinhas/SC
+                        </li>
+                    </ul>
+                </div>
+                <div class="contact-form">
+                    <form onsubmit="return false;">
+                        <div class="input-group">
+                            <label for="nome">Qual o seu nome?</label>
+                            <input type="text" id="nome" placeholder="Seu nome completo">
+                        </div>
+                        <div class="input-group">
+                            <label for="email">E-mail para retorno</label>
+                            <input type="email" id="email" placeholder="seu.email@exemplo.com">
+                        </div>
+                        <div class="input-group">
+                            <label for="msg">Seu pedido ou mensagem</label>
+                            <textarea id="msg" rows="4" placeholder="Descreva os itens ou as dúvidas que possui"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container grid footer-grid">
+            <div class="brand-col">
+                <a href="#" class="logo text-light">
+                    <i class="ph ph-shopping-bag"></i> FrutaFresh
+                </a>
+                <p>Abastecendo com responsabilidade, frescor e respeito 
+                   à saúde de nossos clientes e parceiros comerciais.
+                </p>
+            </div>
+            <div class="link-col">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#cursos">Produtos</a></li>
+                    <li><a href="#numeros">Sobre Nós</a></li>
+                </ul>
+            </div>
+            <div class="link-col">
+                <h4>Comunidade</h4>
+                <ul>
+                    <li><a href="#noticias">Dicas & Novidades</a></li>
+                    <li><a href="#eventos">Dias de Desconto</a></li>
+                    <li><a href="#contato">Fale Conosco</a></li>
+                </ul>
+            </div>
+            <div class="social-col">
+                <h4>Acompanhe</h4>
+                <div class="social-links">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-youtube-logo"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FrutaFresh. Todos os direitos reservados. 
+                Desenvolvedor: Seu Nome</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
